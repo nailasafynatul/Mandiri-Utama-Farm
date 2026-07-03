@@ -13,15 +13,15 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 | **Nama Project** | Mandiri Utama Farm |
 | **Jenis Sistem** | Sistem Informasi Pemesanan Online |
 | **Tech Stack** | Laravel (Local Development) |
+| **Database** | MySQL |
 | **Repository** | https://github.com/nailasafynatul/Mandiri-Utama-Farm |
-| **Live URL** | — |
 | **Status** | Completed (Academic Project) |
 
 ---
 
 # Fitur Utama
 
-### 👤 Pelanggan
+### Pelanggan
 
 - Login & Register
 - Melihat katalog ternak
@@ -35,7 +35,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 - Melihat status pesanan
 - Menghubungi admin melalui WhatsApp
 
-### 👨‍💼 Admin
+### Admin
 
 - Login Admin
 - Dashboard Admin
@@ -49,7 +49,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 # Pages
 
-### 👤 Pelanggan
+### Pelanggan
 
 - Home
 - Produk
@@ -59,7 +59,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 - Tentang Kami
 - Bantuan
 
-### 🔧 Admin
+### Admin
 
 - Dashboard
 - Manajemen Produk
@@ -86,7 +86,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 ---
 
-# ⚙️ Instalasi & Menjalankan Project
+# Instalasi & Menjalankan Project
 Langkah-langkah untuk menyiapkan dan menjalankan project di local development.
 
 ## Prasyarat

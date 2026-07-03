@@ -1,10 +1,10 @@
-# 🐄 Mandiri Utama Farm
+# Mandiri Utama Farm
 
 Website **Sistem Informasi Pemesanan Online Mandiri Utama Farm** berbasis **Laravel** yang dikembangkan sebagai solusi digital untuk membantu proses pemasaran, pemesanan, pembayaran, dan pengelolaan produk peternakan secara lebih efektif dan efisien.
 
 ---
 
-# 🗂️ Overview
+# Overview
 
 Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang penggemukan sapi, jual beli bakalan sapi, sapi potong, sapi perah, serta penjualan produk pendukung peternakan. Website ini dibangun untuk mempermudah pelanggan memperoleh informasi produk, melakukan pemesanan secara online, serta membantu pemilik usaha dalam mengelola produk dan pesanan.
 
@@ -19,7 +19,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 ---
 
-# ✨ Fitur Utama
+# Fitur Utama
 
 ### 👤 Pelanggan
 
@@ -47,7 +47,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 ---
 
-# 📄 Pages
+# Pages
 
 ### 👤 Pelanggan
 
@@ -69,7 +69,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 ---
 
-# 🛠️ Teknologi yang Digunakan
+# Teknologi yang Digunakan
 
 - Laravel
 - PHP

@@ -12,10 +12,10 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 |------------|--------|
 | **Nama Project** | Mandiri Utama Farm |
 | **Jenis Sistem** | Sistem Informasi Pemesanan Online |
-| **Tech Stack** | Laravel, PHP, MySQL, Livewire Volt, Tailwind CSS, Filament |
+| **Tech Stack** | Laravel (Local Development) |
 | **Repository** | https://github.com/nailasafynatul/Mandiri-Utama-Farm |
 | **Live URL** | — |
-| **Status** | ✅ Completed (Academic Project) |
+| **Status** | Completed (Academic Project) |
 
 ---
 
@@ -24,7 +24,6 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 ### 👤 Pelanggan
 
 - Login & Register
-- Login menggunakan Google
 - Melihat katalog ternak
 - Melihat katalog produk
 - Detail produk
@@ -54,7 +53,6 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 
 - Home
 - Produk
-- Detail Produk
 - Keranjang
 - Checkout
 - Pesanan
@@ -89,6 +87,7 @@ Mandiri Utama Farm merupakan usaha peternakan sapi yang bergerak di bidang pengg
 ---
 
 # ⚙️ Instalasi & Menjalankan Project
+Langkah-langkah untuk menyiapkan dan menjalankan project di local development.
 
 ## Prasyarat
 
@@ -155,7 +154,7 @@ php artisan key:generate
 Buka file `.env` lalu sesuaikan konfigurasi berikut.
 
 ```env
-DB_DATABASE=nama_database
+DB_DATABASE=nama_database (sesuaikan database yang sudah dibuat)
 DB_USERNAME=root
 DB_PASSWORD=
 ```
@@ -221,5 +220,40 @@ Website dapat diakses melalui
 ```
 http://localhost:8000
 ```
+
+---
+---
+
+## 11. Jalankan SSH Tunnel (untuk Payment Midtrans)
+
+Buka terminal baru, kemudian jalankan perintah berikut:
+
+```bash
+ssh -p 443 -R0:localhost:8000 free.pinggy.io
+```
+
+Setelah berhasil, Pinggy akan memberikan URL tunnel, misalnya:
+
+```
+https://xxxx-xxx-xxx-xxx-xxx.free.pinggy.net
+```
+
+---
+
+## 12. Update `MIDTRANS_TUNNEL_URL`
+
+Buka file `.env`, kemudian ubah nilai `MIDTRANS_TUNNEL_URL` dengan URL tunnel yang baru diperoleh.
+
+Contoh:
+
+```env
+MIDTRANS_TUNNEL_URL=https://xxxx-xxx-xxx-xxx-xxx.free.pinggy.net
+```
+
+> ⚠️ **Catatan:**
+>
+> - URL tunnel Pinggy akan **berubah setiap kali** menjalankan perintah SSH.
+> - Satu sesi tunnel gratis biasanya **berlaku sekitar 60 menit**.
+> - Jika tunnel berubah atau kedaluwarsa, pastikan memperbarui nilai `MIDTRANS_TUNNEL_URL` sebelum melakukan pengujian pembayaran menggunakan Midtrans.
 
 ---
